@@ -1,0 +1,29 @@
+Celular automata. Like logic-arrows.io but heagonal. Has few levels + sandbox.
+
+
+# Cell types
+
+0. Null         WHITE           internal: none                                  output: never
+1. Merger       RED             internal: none                                  output: if 1+ inputs/internal
+2. Tester       ORANGE          internal: none                                  output: if 2+ inputs/internal
+3. Inverter     YELLOW          internal: none                                  output: if no inputs/internal
+4. Checker      GREEN           internal: none                                  output: if odd amount of inputs/internal
+5. Trigger      CYAN            internal: flips if 1+ inputs                    output: if internal
+6. Locker       BLUE            internal: set if 2+ inputs, clear if 1 input    output: if internal
+7. Reader       MAGENTA         internal: if pressed                            output: if internal
+
+
+# Bit encoding
+
+TTTINNNN NNFFFFFF
+
+T: type (0-7)
+I: internal state (on/off)
+N: near outputs (0+1+2+3+4+5)
+F: far outputs (0+1+2+3+4+5)
+
+
+# Can save and load maps via hex strings.
+# NO ZOOMING. ONLY UNSCALED SPRITES.
+# yay
+
