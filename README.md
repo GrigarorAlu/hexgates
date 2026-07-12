@@ -1,0 +1,2 @@
+# hexgates
+A hexagonal simulator
